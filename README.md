@@ -1,0 +1,2 @@
+# Aprendizaje-Autom-tico-Supervisado-Clasificadores---Reconociendo-Conceptos-y-Reglas
+En este trabajo práctico para la materia de Aprendizaje Automático de la tecnicatura superior en Ciencia de Datos e IA. Se tenía por objetivo diseñar un programa simple desarrollado en python utilizando condicionales que simulen el funcionamiento de las reglas que se aplicarian para una clasificación en el Aprendizaje Automático Supervisado.
